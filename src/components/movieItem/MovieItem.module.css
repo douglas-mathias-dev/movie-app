@@ -1,0 +1,20 @@
+.movie{
+    width: 200px;
+    margin-right: 20px;
+    margin-bottom: 50px;
+}
+
+.detailsBtn{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.detailsBtn:hover{
+    background-color: blue;
+}
